@@ -14,6 +14,7 @@ Most of my work lives in the private [@neurelectra](https://github.com/neurelect
 | **[Retori.ca](https://retori.ca)** | Where organizations and mentors turn their content into grounded AI chat, learning paths & tools | React 18/TS · Node · RAG w/ deterministic citations · multi-tenant whitelabel |
 | **Constellation** | Knowledge & memory hub for AI agents — the brain behind Retori.ca | TypeScript · MCP + REST + gRPC · 45+ MCP tools · Qdrant/Postgres · hybrid retrieval (RRF) |
 | **[embedding-server](https://github.com/neurelectra/embedding-server)** | Open-source semantic-search framework — Python embedding service (EmbeddingGemma), hybrid dense+sparse search, Node SDK | The public sample of how I build |
+| **[youtube-captions](https://github.com/neurelectra/youtube-captions)** | Open-source YouTube transcript & metadata library ([`@neurelectra/youtube-captions` on npm](https://www.npmjs.com/package/@neurelectra/youtube-captions)) — InnerTube captions, Data API search, proxy failover with observability | Extracted from Zaplango's production pipeline |
 
 ## How I build
 
